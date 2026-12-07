@@ -34,7 +34,7 @@ This project was developed as part of the BSc (Hons) Data Science final year pro
 
 ## Live Application
 
-[Launch the Streamlit Application](https://health-risk-prediction-system-nzzrgvoucy5sjjffi2bbsz.streamlit.app/Risk_Predictor)
+[Launch the Streamlit Application](https://health-risk-prediction-system-nzzrgvoucy5sjjffi2bbsz.streamlit.app/)
 
 ## Key Features
 
